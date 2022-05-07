@@ -9,7 +9,8 @@ Prerequisites: Docker, docker-compose
 
 2. Set up a working environment
     - Create a working directory and put your docker-compose.yaml into it (sample is attached)
-    - Create `.X_env` files with environment vars in order to configure services (all vars are listed in default config of the corresponding service. Example: explorer-api - `modules/explorer-api/src/main/resources/application.conf`). 
+    - Create `.X_env` files with environment vars in order to configure services (all vars are listed in default config of the corresponding service. 
+       - Example: explorer-api - `modules/explorer-api/src/main/resources/application.conf`). 
 
 These env files are then referenced in the service definition within docker-compose.yaml:
 
