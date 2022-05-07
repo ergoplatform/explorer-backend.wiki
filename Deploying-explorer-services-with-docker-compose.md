@@ -12,7 +12,8 @@ Prerequisites: Docker, docker-compose
     - Create `.X_env` files with environment vars in order to configure services (all vars are listed in default config of the corresponding service. Example: explorer-api - `modules/explorer-api/src/main/resources/application.conf`). 
 
 These env files are then referenced in the service definition within docker-compose.yaml:
-    ```
+
+```
     api:
         image: oskin1/explorer-api:latest
         env_file:
@@ -20,14 +21,16 @@ These env files are then referenced in the service definition within docker-comp
         - .redis_env
         - .http_env
         ...
-    ```
-    .db_env contents:
-    ```
-    DB_URL=jdbc:postgresql://postgres:5432/<db_name>
-    DB_USER=<db_useer>
-    DB_PASS=<db_pass>
-    ```
-    - Create docker network `docker network create explorer-network`
+```
+
+.db_env contents:
+
+```
+DB_URL=jdbc:postgresql://postgres:5432/<db_name>
+DB_USER=<db_useer>
+DB_PASS=<db_pass>
+```
+- Create docker network `docker network create explorer-network`
 
 3. Prepare frontend build
     - Clone https://github.com/ergoplatform/explorer-frontend.git
